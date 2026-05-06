@@ -1,0 +1,31 @@
+# --- 機密情報 / ローカル設定 ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+.aws/credentials
+
+# --- OS / エディタ ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# --- ビルド成果物 (各言語で必要なら有効化) ---
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+target/
+bin/
+
+# --- プロジェクト固有 ---

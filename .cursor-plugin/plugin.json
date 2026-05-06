@@ -1,0 +1,8 @@
+{
+  "name": "kodak-cursor-plugin",
+  "version": "1.0.0",
+  "description": "Cursor plugin for kodak.",
+  "author": {
+    "name": "kodak"
+  }
+}
